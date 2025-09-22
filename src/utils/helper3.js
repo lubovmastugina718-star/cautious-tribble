@@ -1,4 +1,4 @@
-// Utility functions for repos_cautious-tribble
+// Utility functions for repos_hist_cautious-tribble_20250922
 export function formatDate(date) {
     return new Date(date).toLocaleDateString();
 }
