@@ -13,3 +13,7 @@ Fix linting errors
 ## Update
 
 Improve error handling
+
+## Update
+
+Add new test case
