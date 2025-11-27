@@ -3,3 +3,5 @@ interface app {
 }
 
 # Add new endpoint
+
+# Fix typo in README
