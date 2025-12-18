@@ -17,3 +17,7 @@ Improve error handling
 ## Update
 
 Add new test case
+
+## Update
+
+Add error recovery
