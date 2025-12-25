@@ -1,3 +1,5 @@
 app
 
 Add new utility function
+
+# Improve code readability
