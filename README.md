@@ -27,3 +27,7 @@ Add error recovery
 ## Update
 
 Add unit tests
+
+## Update
+
+Clean up code
